@@ -49,11 +49,11 @@ init:
     - ~/.zshrc:~/.zshrc
 ```
 
-## Configure for VSCode usage
+## Configure SSH for VSCode usage
 
 VSCode reads the list of available hosts from SSH config by default. Revel provides a command to automatically configure or output a valid SSH configuration for your host.
 
-Running `revel ssh-config --print` will output to STDOUT a valid SSH configuration, you can pipe this into a file or remove the `--print` file to have Revel automatically write this configuration to `~/.ssh/revel.config`.
+Running `revel ssh-config` will automatically write the required SSH configuration to `~/.ssh/revel.config`. You can optionally use the `--print` flag to output the configuration to STDOUT, you use this to pipe this a SSH configuration file of your choice.
 
 > In order to make SSH read this configuration, you might need to add `Include revel.config` (or `Include *.config`) to your `~/.ssh/config`.
 

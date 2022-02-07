@@ -1,5 +1,3 @@
-# Usage
-
 This document will guide on using Revel for on a basic scenario and connecting with VSCode remote hosts.
 
 ## Creating a machine configuration

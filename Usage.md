@@ -49,6 +49,14 @@ init:
     - ~/.zshrc:~/.zshrc
 ```
 
+## Create a Revel host
+
+`revel create`
+
+## Provision the Revel host
+
+`revel provision`
+
 ## Configure SSH for VSCode usage
 
 VSCode reads the list of available hosts from SSH config by default. Revel provides a command to automatically configure or output a valid SSH configuration for your host.
@@ -59,7 +67,7 @@ Running `revel ssh-config` will automatically write the required SSH configurati
 
 Once the host is setup, you should be able to see the host in VSCode remote hosts.
 
-## Connecting with VSCode Remote Hosts
+## Connecting with VSCode remote hosts
 
 In VS Code, select `Remote-SSH: Connect to Host...` from the Command Palette (F1, ⇧⌘P) and select your Revel host from the list. By default. 
 Revel hosts should appear as `<name>.revel`.
@@ -67,3 +75,12 @@ Revel hosts should appear as `<name>.revel`.
 :tada: You are now working on a Revel host!
 
 _For more information on using VSCode Remote Hosts, please check the upstream [docs](https://code.visualstudio.com/docs/remote/ssh)_
+
+## SSH to a Revel host
+
+`revel ssh`
+
+## Refresh Revel host information
+
+`revel refresh`
+

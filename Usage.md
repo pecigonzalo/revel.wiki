@@ -1,5 +1,7 @@
 This document will guide on using Revel for on a basic scenario and connecting with VSCode remote hosts.
 
+> Revel commands require a valid AWS configuration. 
+
 ## Creating a machine configuration
 
 Create a configuration for your development machine in `~/.revel.yml`. Going forward, add `-c ~/.revel.yml` to make Revel this configuration.
